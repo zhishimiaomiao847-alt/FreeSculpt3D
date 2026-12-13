@@ -16,7 +16,7 @@ jobs:
 
       - name: Unpack project ZIP
         run: |
-          unzip -q FreeSculpt3D-Android-Project.zip -d unpacked
+          unzip -q FreeSculpt3D-Source.zip -d unpacked
           cp -a unpacked/FreeSculpt3D/. .
 
       - name: Set up JDK 17
